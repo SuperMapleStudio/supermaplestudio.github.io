@@ -16,7 +16,7 @@ const FACTS: { label: string; value: React.ReactNode }[] = [
   { label: "Genre", value: "Action RPG · Dungeon Runner" },
   { label: "Players", value: "Single-player · 1–8 online co-op" },
   { label: "Languages", value: "English" },
-  { label: "Features", value: "Full controller support · Steam Cloud · Family Sharing" },
+  { label: "Features", value: "Full controller support · Steam Achievements · Steam Cloud · Family Sharing" },
   { label: "Price", value: "TBA" },
   { label: "Website", value: <a href="https://supermaplestudio.com/">supermaplestudio.com</a> },
   { label: "Steam", value: <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">store.steampowered.com/app/2862160</a> },
@@ -34,13 +34,12 @@ const FEATURES: { title: string; desc: string }[] = [
   { title: "Solo or 8-player co-op", desc: "Play alone or with up to seven friends online. Loot and monster difficulty scale as more players join." },
 ];
 
-const SCREENSHOTS = Array.from({ length: 8 }, (_, i) => `${IMG}/screenshot-${i + 1}.jpg`);
+const SCREENSHOTS = Array.from({ length: 16 }, (_, i) => `${IMG}/screenshot-${i + 1}.jpg`);
 
 const ART: { file: string; label: string; size: string; aspect: string }[] = [
   { file: "capsule-main.jpg", label: "Main Capsule", size: "1232 × 706", aspect: "1232 / 706" },
   { file: "header-capsule.jpg", label: "Header Capsule", size: "920 × 430", aspect: "920 / 430" },
   { file: "capsule-vertical.jpg", label: "Vertical Capsule", size: "600 × 900", aspect: "600 / 900" },
-  { file: "capsule-hero.jpg", label: "Hero Capsule", size: "748 × 896", aspect: "748 / 896" },
   { file: "key-art-wide.jpg", label: "Wide Key Art (no logo)", size: "3840 × 1240", aspect: "3840 / 1240" },
 ];
 

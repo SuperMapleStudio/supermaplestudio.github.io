@@ -20,7 +20,7 @@ const FACTS: { label: string; value: React.ReactNode }[] = [
   { label: "Players", value: "Single-player · 1–8 online co-op" },
   { label: "Languages", value: "English" },
   { label: "Features", value: "Full controller support · Steam Achievements · Steam Cloud · Family Sharing" },
-  { label: "Price", value: "TBA" },
+  { label: "Price", value: "$19.99" },
   { label: "Website", value: <a href="https://supermaplestudio.com/">supermaplestudio.com</a> },
   { label: "Steam", value: <a href={STEAM_URL} target="_blank" rel="noopener noreferrer">store.steampowered.com/app/2862160</a> },
   { label: "Press Contact", value: <a href={`mailto:${PRESS_EMAIL}`}>{PRESS_EMAIL}</a> },

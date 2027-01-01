@@ -5,7 +5,10 @@ import { CustomCursor } from "../app/components/CustomCursor";
 // All press assets live in public/presskit/ so they are served at stable,
 // un-hashed URLs that journalists can link to or download directly.
 const IMG = "/presskit/images";
-const ZIP_URL = "/presskit/TribalTowers_PressKit.zip";
+// Bump whenever any press asset changes, so browsers fetch the new files
+// instead of showing cached copies.
+const ASSET_VERSION = "2027-01-01";
+const ZIP_URL = `/presskit/TribalTowers_PressKit.zip?v=${ASSET_VERSION}`;
 const PRESS_EMAIL = "Office@SuperMapleStudio.com";
 
 const FACTS: { label: string; value: React.ReactNode }[] = [
@@ -34,7 +37,7 @@ const FEATURES: { title: string; desc: string }[] = [
   { title: "Solo or 8-player co-op", desc: "Play alone or with up to seven friends online. Loot and monster difficulty scale as more players join." },
 ];
 
-const SCREENSHOTS = Array.from({ length: 16 }, (_, i) => `${IMG}/screenshot-${i + 1}.jpg`);
+const SCREENSHOTS = Array.from({ length: 16 }, (_, i) => `${IMG}/screenshot-${i + 1}.jpg?v=${ASSET_VERSION}`);
 
 const ART: { file: string; label: string; size: string; aspect: string }[] = [
   { file: "capsule-main.jpg", label: "Main Capsule", size: "1232 × 706", aspect: "1232 / 706" },
@@ -189,7 +192,7 @@ export default function PressKit() {
       {/* Hero */}
       <header style={{ position: "relative", padding: "140px 24px 90px", overflow: "hidden" }}>
         <img
-          src={`${IMG}/key-art-wide.jpg`}
+          src={`${IMG}/key-art-wide.jpg?v=${ASSET_VERSION}`}
           alt=""
           style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 40%" }}
         />
@@ -305,7 +308,7 @@ export default function PressKit() {
         <section style={{ marginTop: 96 }}>
           <SectionHeading eyebrow="Video" title="Trailer" id="trailer" />
           <a href={STEAM_URL} target="_blank" rel="noopener noreferrer" className="pk-tile pk-trailer" style={{ aspectRatio: "600 / 337", maxWidth: 760 }}>
-            <img src={`${IMG}/trailer-thumbnail.jpg`} alt="Tribal Towers overview trailer" loading="lazy" />
+            <img src={`${IMG}/trailer-thumbnail.jpg?v=${ASSET_VERSION}`} alt="Tribal Towers overview trailer" loading="lazy" />
             <span className="pk-play" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill={C.cream}><path d="M8 5v14l11-7z" /></svg>
             </span>
@@ -332,7 +335,7 @@ export default function PressKit() {
             {ART.map((a) => (
               <AssetTile
                 key={a.file}
-                src={`${IMG}/${a.file}`}
+                src={`${IMG}/${a.file}?v=${ASSET_VERSION}`}
                 alt={`Tribal Towers ${a.label}`}
                 aspect={a.aspect}
                 caption={`${a.label} · ${a.size}`}

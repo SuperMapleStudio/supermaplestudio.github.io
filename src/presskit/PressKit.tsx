@@ -7,7 +7,7 @@ import { CustomCursor } from "../app/components/CustomCursor";
 const IMG = "/presskit/images";
 // Bump whenever any press asset changes, so browsers fetch the new files
 // instead of showing cached copies.
-const ASSET_VERSION = "2027-01-01";
+const ASSET_VERSION = "2027-01-01b";
 const ZIP_URL = `/presskit/TribalTowers_PressKit.zip?v=${ASSET_VERSION}`;
 const PRESS_EMAIL = "Office@SuperMapleStudio.com";
 
@@ -43,6 +43,7 @@ const ART: { file: string; label: string; size: string; aspect: string }[] = [
   { file: "capsule-main.jpg", label: "Main Capsule", size: "1232 × 706", aspect: "1232 / 706" },
   { file: "header-capsule.jpg", label: "Header Capsule", size: "920 × 430", aspect: "920 / 430" },
   { file: "capsule-vertical.jpg", label: "Vertical Capsule", size: "600 × 900", aspect: "600 / 900" },
+  { file: "logo-transparent.png", label: "Logo (transparent PNG)", size: "1280 × 269", aspect: "1280 / 269" },
   { file: "key-art-wide.jpg", label: "Wide Key Art (no logo)", size: "3840 × 1240", aspect: "3840 / 1240" },
 ];
 

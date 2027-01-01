@@ -409,7 +409,7 @@ function StudioVisionSection() {
             { value: "8", label: "Max Co-op Players" },
             { value: "∞", label: "Unique Dungeon Runs" },
             { value: "Indie", label: "Truly Independent" },
-            { value: "2026", label: "Coming to Steam" },
+            { value: "Jan 6, 2027", label: "Coming to Steam" },
           ].map((stat) => (
             <div
               key={stat.label}
@@ -850,7 +850,7 @@ function Footer() {
           letterSpacing: "0.06em",
         }}
       >
-        © 2026 Super Maple Studio · All rights reserved · Made with ❤️ and a sprinkle of maple magic
+        © 2027 Super Maple Studio · All rights reserved · Made with ❤️ and a sprinkle of maple magic
       </p>
       <p style={{ marginTop: 10 }}>
         <a

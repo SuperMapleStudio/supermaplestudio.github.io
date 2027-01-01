@@ -11,7 +11,7 @@ const PRESS_EMAIL = "Office@SuperMapleStudio.com";
 const FACTS: { label: string; value: React.ReactNode }[] = [
   { label: "Developer", value: "Super Maple Studio" },
   { label: "Publisher", value: "Super Maple Studio (self-published)" },
-  { label: "Release Date", value: "Coming 2026" },
+  { label: "Release Date", value: "Coming Jan 6, 2027" },
   { label: "Platform", value: "PC (Windows) — Steam" },
   { label: "Genre", value: "Action RPG · Dungeon Runner" },
   { label: "Players", value: "Single-player · 1–8 online co-op" },
@@ -378,7 +378,7 @@ export default function PressKit() {
 
       <footer style={{ background: C.bark, borderTop: `1px solid ${C.border}`, padding: "32px 24px", textAlign: "center" }}>
         <p style={{ color: C.muted, fontSize: 12, letterSpacing: "0.06em" }}>
-          © 2026 Super Maple Studio · All rights reserved ·{" "}
+          © 2027 Super Maple Studio · All rights reserved ·{" "}
           <a href="/" style={{ color: C.golden, textDecoration: "none" }}>supermaplestudio.com</a>
         </p>
       </footer>

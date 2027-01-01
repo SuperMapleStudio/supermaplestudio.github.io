@@ -7,7 +7,7 @@ import { CustomCursor } from "../app/components/CustomCursor";
 const IMG = "/presskit/images";
 // Bump whenever any press asset changes, so browsers fetch the new files
 // instead of showing cached copies.
-const ASSET_VERSION = "2027-01-01c";
+const ASSET_VERSION = "2027-01-01d";
 const ZIP_URL = `/presskit/TribalTowers_PressKit.zip?v=${ASSET_VERSION}`;
 const PRESS_EMAIL = "Office@SuperMapleStudio.com";
 
